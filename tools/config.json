@@ -1,0 +1,33 @@
+{
+ "n": 5105,
+ "name": "Racing Games Planner",
+ "function": "Local racing games planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#e9c46a",
+ "layout": "quest",
+ "port": 51050,
+ "defaults": [
+  22.0,
+  5.5,
+  1.0,
+  7.0
+ ],
+ "result": [
+  16.5,
+  2.36,
+  12.5,
+  25.0
+ ],
+ "inputs": [
+  "Planned races",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M22 88 q38-52 76-64 M22 102 q44-40 84-44\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M34 84 l10 6 M54 68 l10 6 M74 54 l10 5\" stroke=\"#e9c46a\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"28\" cy=\"34\" r=\"9\" fill=\"none\" stroke=\"#e9c46a\" stroke-width=\"6\"/></svg>"
+}
